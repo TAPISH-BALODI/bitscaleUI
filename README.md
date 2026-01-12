@@ -19,10 +19,10 @@ Licensed under MIT and built to showcase React/Next.js proficiency.
 npm install
 ```
 
-3. **Run the development server**
+ **Run the development server**
 ```bash
 npm run dev
 ```
 
-4. **Open in browser**
+ **Open in browser**
 Navigate to `http://localhost:3000` to see the application
